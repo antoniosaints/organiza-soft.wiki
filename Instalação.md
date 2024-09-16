@@ -1,0 +1,1 @@
+Segue o processo de instalação do sistema
